@@ -1,7 +1,8 @@
-@"
-.history/
 __pycache__/
+.history/
 .ipynb_checkpoints/
-*.pyc
+*.py[cod]
 .env
-"@ | Set-Content -Encoding utf8 .gitignore
+*$py.class
+.vscode/
+.idea/
