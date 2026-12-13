@@ -12,6 +12,7 @@ This repository contains Python projects and practical implementations developed
 4. **[PR04: Data Analyzer and Transformer](PR04/README.md)**
 5. **[PR06: Personal Journal Manager](PR06/README.md)**
 6. **[PR07: Multi-Utility Toolkit](PR07/README.md)**
+7. **[Stock Market Analysis](final_pr/README.md)**
 
 ---
 
