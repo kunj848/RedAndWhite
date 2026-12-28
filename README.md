@@ -14,6 +14,7 @@ This repository contains Python projects and practical implementations developed
 6. **[PR07: Multi-Utility Toolkit](PR07/README.md)**
 7. **[Stock Market Analysis](final_pr/README.md)**
 8. **[Practical Exam: Personal Fitness Tracker Dashboard](practical_exam/README.md)**
+9. **[COVID-19 Data Analysis and Visualization (`covid19_final_project/README.md`)](covid19_final_project/README.md)**
 
 ---
 
@@ -321,6 +322,18 @@ Run from the repository root:
 
 ```bash
 python PR07/Main.py
+```
+
+### Final Project: COVID-19 Data Analysis and Visualization
+
+A complete, GitHub-ready data analysis project built on real **Johns Hopkins CSSE** and **Oxford OxCGRT** datasets (12 countries across 6 regions, `2020-01-22` to `2022-12-31`). Includes data cleaning and auditing, 7 static **Matplotlib/Seaborn** charts, 4 interactive **Plotly** HTML dashboards, an executed storytelling **Jupyter Notebook**, and full documentation.
+
+See [`covid19_final_project/README.md`](covid19_final_project/README.md) for the visual gallery, key findings, assumptions, and setup instructions.
+
+Run from inside `covid19_final_project/`:
+
+```bash
+python main.py
 ```
 
 ## 🛠️ Requirements
