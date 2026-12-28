@@ -12,9 +12,10 @@ This repository contains Python projects and practical implementations developed
 4. **[PR04: Data Analyzer and Transformer](PR04/README.md)**
 5. **[PR06: Personal Journal Manager](PR06/README.md)**
 6. **[PR07: Multi-Utility Toolkit](PR07/README.md)**
-7. **[Stock Market Analysis](final_pr/README.md)**
-8. **[Practical Exam: Personal Fitness Tracker Dashboard](practical_exam/README.md)**
-9. **[COVID-19 Data Analysis and Visualization (`covid19_final_project/README.md`)](covid19_final_project/README.md)**
+7. **[PR 09: Visualizer — Pandas Analyzer & Data Visualization](PR09/README.md)**
+8. **[Stock Market Analysis](final_pr/README.md)**
+9. **[Practical Exam: Personal Fitness Tracker Dashboard](practical_exam/README.md)**
+10. **[COVID-19 Data Analysis and Visualization (`covid19_final_project/README.md`)](covid19_final_project/README.md)**
 
 ---
 
@@ -322,6 +323,18 @@ Run from the repository root:
 
 ```bash
 python PR07/Main.py
+```
+
+### PR 09: Visualizer — Pandas Analyzer & Data Visualization
+
+An object-oriented (`BaseDataAnalyzer` → `SalesDataAnalyzer`) sales data analysis and visualization suite built with **Pandas**, **NumPy**, **Matplotlib**, and **Seaborn**. Features an 8-option menu-driven CLI, NumPy array indexing/slicing, DataFrame combining (`concat`, `merge`, `join`, `+` operator overloading) & splitting, missing-data handling, pivot tables, 8 static PNG charts, and an executed Jupyter notebook.
+
+See [`PR09/README.md`](PR09/README.md) for the visual gallery, statistical findings, and walkthrough.
+
+Run from the repository root:
+
+```bash
+python PR09/pr09_visualizer.py
 ```
 
 ### Final Project: COVID-19 Data Analysis and Visualization
