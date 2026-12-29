@@ -10,12 +10,13 @@ This repository contains Python projects and practical implementations developed
 2. **[Project 2: Logic Box (`logic_box.py`)](#-project-2-logic-box---pattern-generator--number-analyzer)**
 3. **[Project 3: Student Data Organizer (`master_program3.py`)](#-project-3-student-data-organizer)**
 4. **[PR04: Data Analyzer and Transformer](PR04/README.md)**
-5. **[PR06: Personal Journal Manager](PR06/README.md)**
-6. **[PR07: Multi-Utility Toolkit](PR07/README.md)**
-7. **[PR 09: Visualizer — Pandas Analyzer & Data Visualization](PR09/README.md)**
-8. **[Stock Market Analysis](final_pr/README.md)**
-9. **[Practical Exam: Personal Fitness Tracker Dashboard](practical_exam/README.md)**
-10. **[COVID-19 Data Analysis and Visualization (`covid19_final_project/README.md`)](covid19_final_project/README.md)**
+5. **[PR05: OOP Wrapper — Employee Management System](PR05/README.md)**
+6. **[PR06: Personal Journal Manager](PR06/README.md)**
+7. **[PR07: Multi-Utility Toolkit](PR07/README.md)**
+8. **[PR 09: Visualizer — Pandas Analyzer & Data Visualization](PR09/README.md)**
+9. **[Stock Market Analysis](final_pr/README.md)**
+10. **[Practical Exam: Personal Fitness Tracker Dashboard](practical_exam/README.md)**
+11. **[COVID-19 Data Analysis and Visualization (`covid19_final_project/README.md`)](covid19_final_project/README.md)**
 
 ---
 
@@ -298,6 +299,18 @@ Run from the repository root:
 
 ```bash
 python PR04/pr04.py
+```
+
+### PR05: OOP Wrapper — Employee Management System
+
+A zero-dependency Object-Oriented Python program implementing multilevel inheritance (`Person` → `Employee` → `Manager`), encapsulation (`__employee_id`, `__salary`), `super()`, method overriding, polymorphism, alternate constructors (`from_dict`), operator overloading (`==`, `<`, `>`), and a validated 5-option console menu.
+
+See [`PR05/README.md`](PR05/README.md) for the class diagram, assumptions, and sample walkthrough.
+
+Run from the repository root:
+
+```bash
+python PR05/pr05.py
 ```
 
 ### PR06: Personal Journal Manager
